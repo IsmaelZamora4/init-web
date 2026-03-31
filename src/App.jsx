@@ -91,7 +91,7 @@ export default function App() {
             <span className="quickIcon" aria-hidden="true">
               🍽️
             </span>
-            <span>Ver Nuestro Menú Completo</span>
+            <span>Ver Menú</span>
           </a>
 
           <a
