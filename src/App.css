@@ -1,0 +1,502 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;500;600&display=swap');
+
+:root {
+  --black-main: #0f0f0f;
+  --black-secondary: #1a1a1a;
+  --gold-main: #d4af37;
+  --gold-hover: #e6c65c;
+  --white-main: #ffffff;
+  --gray-secondary: #b3b3b3;
+  font-family: 'Poppins', Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--black-main);
+  color: var(--white-main);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: radial-gradient(circle at 20% 10%, #1a1a1a 0%, #0f0f0f 52%, #0f0f0f 100%);
+}
+
+.card {
+  width: min(560px, 100%);
+  border-radius: 28px;
+  border: 1px solid var(--gold-main);
+  background: var(--black-secondary);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(212, 175, 55, 0.1) inset;
+  padding: 28px 24px;
+  text-align: center;
+}
+
+.logoWrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.logoCircle {
+  width: 108px;
+  aspect-ratio: 1;
+  border-radius: 999px;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--gold-main);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+}
+
+.logoCircle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+h1 {
+  margin: 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 600;
+  color: var(--gold-main);
+  font-size: clamp(1.85rem, 4vw, 2.35rem);
+  letter-spacing: 0.5px;
+}
+
+.lead {
+  margin: 24px auto;
+  line-height: 1.45;
+  color: var(--gray-secondary);
+  font-size: clamp(1.03rem, 2.2vw, 1.25rem);
+  max-width: 46ch;
+  font-weight: 400;
+}
+
+.cta {
+  display: inline-block;
+  margin-bottom: 26px;
+  color: var(--gold-main);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.1rem;
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.cta:hover {
+  transform: translateY(-1px);
+  color: var(--gold-hover);
+}
+
+.cta:active,
+.cta:focus-visible {
+  transform: translateY(-1px);
+  color: var(--gold-hover);
+}
+
+.location {
+  border-radius: 24px;
+  overflow: hidden;
+  background: var(--black-secondary);
+  border: 1px solid var(--gold-main);
+  text-align: left;
+}
+
+.imageFrame {
+  padding: 14px;
+  padding-bottom: 0;
+}
+
+.imageFrame img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 22px;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  transition: transform 0.45s ease;
+}
+
+.location:hover .imageFrame img {
+  transform: scale(1.03);
+}
+
+.location:active .imageFrame img,
+.location:focus-within .imageFrame img {
+  transform: scale(1.03);
+}
+
+.locationText {
+  padding: 18px 18px 22px;
+}
+
+h2 {
+  margin: 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 600;
+  color: var(--white-main);
+  font-size: clamp(1.55rem, 3.8vw, 2rem);
+}
+
+.locationText p {
+  margin: 10px 0 0;
+  color: var(--gray-secondary);
+  font-size: clamp(1.02rem, 2.5vw, 1.24rem);
+  font-weight: 500;
+}
+
+.locationAddress {
+  margin-top: 8px;
+  color: var(--white-main);
+  font-weight: 500;
+}
+
+.locationHours {
+  margin-top: 8px;
+  font-size: clamp(0.95rem, 2.2vw, 1.08rem);
+  font-weight: 500;
+}
+
+.locationCta {
+  margin: 16px auto 0;
+  display: block;
+  width: max-content;
+  text-decoration: none;
+  color: var(--black-main);
+  background: var(--gold-main);
+  border: 1px solid var(--gold-main);
+  border-radius: 10px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  padding: 10px 18px;
+  transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.locationCta:hover {
+  transform: scale(1.05);
+  background: var(--gold-hover);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.24);
+}
+
+.locationCta:active,
+.locationCta:focus-visible {
+  transform: scale(1.05);
+  background: var(--gold-hover);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.24);
+}
+
+.quickLinks {
+  margin-top: 22px;
+  display: grid;
+  gap: 16px;
+}
+
+.quickButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  text-decoration: none;
+  color: var(--black-main);
+  font-weight: 500;
+  background: var(--gold-main);
+  border: 1px solid var(--gold-main);
+  border-radius: 12px;
+  padding: 10px 18px;
+  min-height: 62px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+  will-change: transform;
+  touch-action: manipulation;
+}
+
+.quickButton span:last-child {
+  width: 100%;
+  text-align: center;
+  font-size: clamp(1rem, 2.4vw, 1.2rem);
+}
+
+.quickButton:hover {
+  transform: scale(1.05);
+  background: var(--gold-hover);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.24);
+}
+
+.quickButton:active,
+.quickButton:focus-visible {
+  transform: scale(1.05);
+  background: var(--gold-hover);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.24);
+}
+
+.quickButtonPrimary {
+  background: linear-gradient(180deg, var(--gold-hover) 0%, var(--gold-main) 100%);
+}
+
+.quickIcon {
+  position: absolute;
+  left: 14px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #ffffff;
+  font-size: 1.3rem;
+  line-height: 1;
+}
+
+.socialLinks {
+  margin-top: 24px;
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+}
+
+.socialLinks a {
+  text-decoration: none;
+  color: var(--gold-main);
+  font-size: 2rem;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.socialLinks a svg {
+  display: block;
+}
+
+.socialLinks a:hover {
+  transform: scale(1.05);
+  color: var(--gold-hover);
+}
+
+.socialLinks a:active,
+.socialLinks a:focus-visible {
+  transform: scale(1.05);
+  color: var(--gold-hover);
+}
+
+.socialProof {
+  margin-top: 18px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: #141414;
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+  position: relative;
+  overflow: hidden;
+  animation: socialProofGlow 2.1s ease-in-out infinite;
+}
+
+.socialProof::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 30%, rgba(230, 198, 92, 0.22) 50%, transparent 70%);
+  transform: translateX(-130%);
+  animation: socialProofShimmer 2.6s linear infinite;
+  pointer-events: none;
+}
+
+.socialProofStars {
+  margin: 0;
+  font-size: 1.1rem;
+  letter-spacing: 2px;
+  animation: starsShine 1.4s ease-in-out infinite;
+}
+
+.socialProofText {
+  margin: 6px 0 0;
+  color: var(--white-main);
+  font-weight: 700;
+  font-size: clamp(0.95rem, 2.2vw, 1.05rem);
+}
+
+.sectionDivider {
+  height: 1px;
+  width: 100%;
+  margin: 24px 0 18px;
+  background: linear-gradient(90deg, transparent 0%, rgba(212, 175, 55, 0.95) 20%, rgba(212, 175, 55, 0.95) 80%, transparent 100%);
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.25);
+}
+
+.tiktokSection {
+  text-align: center;
+}
+
+.tiktokCard {
+  width: min(360px, 100%);
+  margin: 0 auto;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(212, 175, 55, 0.55);
+  background: #0f0f0f;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.24);
+  display: block;
+  position: relative;
+  text-decoration: none;
+}
+
+.tiktokCard img {
+  width: 100%;
+  height: 540px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s ease;
+}
+
+.tiktokCard:hover img,
+.tiktokCard:focus-visible img,
+.tiktokCard:active img {
+  transform: scale(1.06);
+}
+
+.tiktokOverlay {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 14px;
+  background: linear-gradient(180deg, rgba(15, 15, 15, 0) 0%, rgba(15, 15, 15, 0.9) 45%, rgba(15, 15, 15, 0.98) 100%);
+  color: var(--white-main);
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+}
+
+.tiktokOverlay svg {
+  font-size: 1.5rem;
+  color: var(--gold-main);
+}
+
+.tiktokOverlay p {
+  margin: 0;
+  color: var(--white-main);
+  font-weight: 500;
+}
+
+.tiktokOverlay span {
+  background: var(--gold-main);
+  color: var(--black-main);
+  border-radius: 10px;
+  padding: 8px 14px;
+  font-weight: 600;
+}
+
+.tiktokCard:hover .tiktokOverlay span {
+  background: var(--gold-hover);
+}
+
+.tiktokCard:active .tiktokOverlay span,
+.tiktokCard:focus-visible .tiktokOverlay span {
+  background: var(--gold-hover);
+}
+
+.fadeIn {
+  animation: fadeInUp 0.75s ease both;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.isVisible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.revealDelay1 {
+  transition-delay: 0.08s;
+}
+
+.revealDelay2 {
+  transition-delay: 0.14s;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes socialProofGlow {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+    border-color: rgba(212, 175, 55, 0.45);
+  }
+  50% {
+    transform: translateY(-2px) scale(1.015);
+    box-shadow: 0 10px 24px rgba(212, 175, 55, 0.22), 0 8px 20px rgba(0, 0, 0, 0.25);
+    border-color: rgba(230, 198, 92, 0.95);
+  }
+}
+
+@keyframes starsShine {
+  0%,
+  100% {
+    opacity: 0.72;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes socialProofShimmer {
+  from {
+    transform: translateX(-130%);
+  }
+  to {
+    transform: translateX(130%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fadeIn,
+  .reveal,
+  .quickButton,
+  .locationCta,
+  .imageFrame img,
+  .socialLinks a,
+  .cta,
+  .socialProof,
+  .socialProofStars {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+
+  .reveal {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 18px;
+    border-radius: 20px;
+  }
+
+  .location {
+    border-radius: 18px;
+  }
+}
