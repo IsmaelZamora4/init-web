@@ -84,7 +84,7 @@ export default function App() {
 
           <a
             className="quickButton"
-            href="https://drive.google.com/file/d/1LCQ_aEUwpfZT2NWyYHFFMXzHvtU-I7b3/view"
+            href="https://drive.google.com/file/d/15J3oPq1VPbKpDwBj_matIMdjALO4vwzI/view?usp=sharing"
             target="_blank"
             rel="noreferrer"
           >
